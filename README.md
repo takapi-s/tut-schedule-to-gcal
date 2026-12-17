@@ -6,7 +6,7 @@
 
 ## 技術選定
 
-Python CLI で教務サイトを操作し、取得した HTML を授業データに変換します。Google Calendar では管理対象の予定だけを照合し、追加・更新・削除します。
+自分の時間割を毎学期 Google Calendar に転記する手間を減らすために作りました。Python CLI で教務サイトを操作し、取得した HTML を授業データに変換します。Google Calendar では管理対象の予定だけを照合し、追加・更新・削除します。
 
 [仕組み・代替案・依存関係](docs/tech-stack.md)
 
